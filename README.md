@@ -86,7 +86,7 @@ You are free to use and/or refer to the CMRxRecon challenge and datasets in your
 **CMRx Series Challenge Summary Papers**
 1. Lyu J, Qin C, Wang S, et al. The state-of-the-art in cardiac MRI reconstruction: Results of the CMRxRecon challenge in MICCAI 2023. Medical Image Analysis, 2025, 101: 103485. Doi: https://doi.org/10.1016/j.media.2025.103485 
 2. Wang K, Qin C, Shi Z, et al. Extreme cardiac MRI analysis under respiratory motion: Results of the CMRxMotion Challenge. Medical Image Analysis, 2025: 103883. Doi: https://doi.org/10.1016/j.media.2025.103883
-3. Wang F, Wang Z, Li Y, et al. Towards Modality-and Sampling-Universal Learning Strategies for Accelerating Cardiovascular Imaging: Summary of the CMRxRecon2024 Challenge. IEEE Transactions on Medical Imaging, 2025. Doi: 10.1109/TMI.2025.3641610
+3. Wang F, Wang Z, Li Y, et al. Towards Modality-and Sampling-Universal Learning Strategies for Accelerating Cardiovascular Imaging: Summary of the CMRxRecon2024 Challenge. IEEE Transactions on Medical Imaging, 2025. Doi: https://doi.org/10.1109/TMI.2025.3641610 
 
 **Reference for previously algorithms from the organizers:**
 1. Wang C, Li Y, Lv J, et al. Recommendation for Cardiac Magnetic Resonance Imaging-Based Phenotypic Study: Imaging Part. Phenomics. 2021, 1(4): 151-170. Doi: https://doi.org/10.1007/s43657-021-00018-x 
